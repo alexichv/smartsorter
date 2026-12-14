@@ -9,9 +9,9 @@ import { analyze, searchText } from "./lib/api";
 import { clearHistory, loadHistory, saveScan } from "./lib/stats";
 
 export default function App() {
-  const [view, setView] = useState("scan"); // scan | collecte | impact
-  const [status, setStatus] = useState("idle"); // idle | loading | done | error
-  const [preview, setPreview] = useState(null); // photo capturée (null si recherche texte)
+  const [view, setView] = useState("scan"); 
+  const [status, setStatus] = useState("idle"); 
+  const [preview, setPreview] = useState(null); 
   const [query, setQuery] = useState("");
   const [result, setResult] = useState(null);
   const [error, setError] = useState("");
