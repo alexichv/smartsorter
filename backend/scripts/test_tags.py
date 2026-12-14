@@ -1,10 +1,3 @@
-"""Vérifie si des points textile / piles / électro existent autour de toi (données Geoapify).
-
-Usage, depuis le dossier backend :
-    python scripts/test_tags.py TA_CLE_GEOAPIFY [latitude] [longitude]
-
-Coût : environ 50 crédits sur tes 3 000 par jour.
-"""
 import sys
 
 import httpx
