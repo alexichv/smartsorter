@@ -1,8 +1,3 @@
-"""Teste l'API sur un dossier de photos.
-
-Usage (serveur lancé sur :8000) :
-    python scripts/batch_test.py ../test_images
-"""
 import base64
 import mimetypes
 import sys
