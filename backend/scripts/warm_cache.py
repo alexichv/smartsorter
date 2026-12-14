@@ -1,18 +1,10 @@
-"""Pré-charge les points de collecte de ta zone de démo (stockés dans geo_cache.json).
-
-Usage, depuis le dossier backend :
-    python scripts/warm_cache.py LATITUDE LONGITUDE
-
-Relance automatiquement les types qui échouent (serveurs saturés).
-Laisse tourner jusqu'à ce que tout soit "OK", puis garde le fichier geo_cache.json.
-"""
 import sys
 import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from fastapi import HTTPException  # noqa: E402
+from fastapi import HTTPException 
 
 import main  # noqa: E402
 
