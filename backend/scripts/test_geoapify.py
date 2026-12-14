@@ -14,7 +14,7 @@ TESTS = {"pharmacies": "healthcare.pharmacy", "points de recyclage": "service.re
 for label, category in TESTS.items():
     params = {
         "categories": category,
-        "filter": f"circle:{lon},{lat},3000",  # attention : longitude d'abord
+        "filter": f"circle:{lon},{lat},3000",  
         "bias": f"proximity:{lon},{lat}",
         "limit": 5,
         "apiKey": key,
