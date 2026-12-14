@@ -5,3 +5,4 @@ __pycache__/
 .venv/
 test_images/
 .DS_Store
+backend/geo_cache.json
