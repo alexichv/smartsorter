@@ -1,8 +1,3 @@
-"""Teste l'API Geoapify directement, sans passer par l'appli.
-
-Usage, depuis le dossier backend :
-    python scripts/test_geoapify.py TA_CLE_GEOAPIFY [latitude] [longitude]
-"""
 import json
 import sys
 import time
