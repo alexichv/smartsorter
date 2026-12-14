@@ -17,7 +17,7 @@ body {
   line-height: 1.5;
 }
 
-/* Le couvercle du bac se soulève : confirme qu'un déchet vient d'être trié. */
+
 .bin-lid {
   transform-box: view-box;
   transform-origin: 8px 26px;
